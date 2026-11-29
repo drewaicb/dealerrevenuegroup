@@ -253,8 +253,8 @@
           <p class="service-note">A BMW &amp; MINI dealer has filed <strong>58 co-op claims</strong> through ClaimSmith™ since March 2026 — 27 BMW, 31 MINI — for <strong>$73,490</strong> in co-op claimed.</p>
           <div class="service-scope">
             <div class="service-scope-row">
-              <span class="scope-tag scope-next">Partners wanted</span> BMW, MINI and Acura are running today, with Hyundai next. We&rsquo;re looking for co-op partners with other brands to help build the next programs.
-              <a href="#partner" class="partner-link" onclick="openPartnerForm(event)">Become a ClaimSmith™ partner →</a>
+              <span class="scope-tag scope-next">New brands</span> BMW, MINI and Acura are running today, with Hyundai next. Need help with another brand? Let&rsquo;s talk. We can typically onboard and test a new brand in under a week.
+              <a href="#partner" class="partner-link" onclick="openPartnerForm(event)">Ask about your brand →</a>
             </div>
           </div>
           <a href="#contact" class="early-access-btn" onclick="openCTAModal(event,'coop')">Request a co-op workflow review →</a>
@@ -624,7 +624,7 @@
             </div>
 
             <!-- ClaimSmith partner inputs. Shown only when the form is opened
-                 from the "Become a partner" link; applyProduct() hides them
+                 from the "Ask about your brand" link; applyProduct() hides them
                  again if the visitor switches products. -->
             <div id="cs-partner-fields" hidden>
               <div class="cta-row full">
@@ -846,9 +846,9 @@
       openCTAModal(e, 'coop');
       gaEvent('cta_open', { service: 'coop', form: 'partner' });
       partnerMode = true;
-      document.getElementById('cs-headline').textContent   = 'Become a ClaimSmith\u2122 partner.';
-      document.getElementById('cs-sub').textContent        = 'BMW, MINI and Acura are running today, Hyundai is next, and we are building more brands with dealers who carry them. Tell us which brand you carry and we will be in touch about what a partnership looks like.';
-      document.getElementById('cs-submit-btn').textContent = 'Send my partner request \u2192';
+      document.getElementById('cs-headline').textContent   = 'Bring ClaimSmith\u2122 to your brand.';
+      document.getElementById('cs-sub').textContent        = 'BMW, MINI and Acura are running today, with Hyundai next. Tell us which brands need help and we will be in touch within one business day. We can typically onboard and test a new brand in under a week.';
+      document.getElementById('cs-submit-btn').textContent = 'Send my brand request \u2192';
       document.getElementById('cs-partner-fields').hidden = false;
       document.getElementById('cs-brand').required = true;
     };
@@ -966,7 +966,7 @@
           ad_tracking:         ['Request received.', 'We\u2019ll be in touch to walk you through the monthly report and tell you what we need to check your export format.'],
           unsure:              ['Got it \u2014 we\u2019ll be in touch.', 'We\u2019ll read what you wrote and come back within one business day with which product fits, if any does.']
         }[svc];
-        if (isPartner) done = ['Partner request received.', 'Thanks \u2014 we\u2019ll be in touch within one business day about bringing ClaimSmith\u2122 to your brand.'];
+        if (isPartner) done = ['Request received.', 'Thanks \u2014 we\u2019ll be in touch within one business day about bringing ClaimSmith\u2122 to your brand.'];
         if (done) {
           document.getElementById('cs-success-title').textContent = done[0];
           document.getElementById('cs-success-body').textContent  = done[1];
